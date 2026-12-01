@@ -750,3 +750,166 @@ body {
     margin-top: 20px;
     padding: 10px;
 }
+
+/* Add Loan Application - Centered Layout */
+
+.application-page {
+    min-height: 100vh;
+    width: 100%;
+    box-sizing: border-box;
+    background: #f5f7fb;
+    padding: 35px 30px;
+}
+
+.application-content {
+    width: 100%;
+    max-width: 1050px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.application-page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.application-title {
+    font-size: 26px !important;
+    font-weight: 700 !important;
+    color: #172b4d;
+}
+
+.application-subtitle {
+    font-size: 14px !important;
+    color: #64748b;
+    margin-top: 6px !important;
+}
+
+.application-form-card {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 32px;
+    border: 1px solid #e5eaf2;
+    border-radius: 14px !important;
+    background: #ffffff;
+    box-shadow: 0 5px 25px rgba(15, 23, 42, 0.04) !important;
+}
+
+.application-section {
+    padding: 8px 0 28px;
+}
+
+.application-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 26px;
+}
+
+.application-section-icon {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    border-radius: 11px;
+    background: #eff6ff;
+    color: #2563eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.application-section-title {
+    font-size: 17px !important;
+    font-weight: 700 !important;
+    color: #172b4d;
+}
+
+.application-section-description {
+    font-size: 13px !important;
+    color: #64748b;
+    margin-top: 3px !important;
+}
+
+.application-divider {
+    margin: 8px 0 26px !important;
+    border-color: #edf0f5 !important;
+}
+
+.product-limit-card {
+    padding: 20px;
+    border: 1px solid #dbeafe;
+    border-radius: 10px !important;
+    background: #f8fbff !important;
+}
+
+.product-limit-title {
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    color: #1e40af;
+}
+
+.product-limit-label {
+    font-size: 12px !important;
+    color: #64748b;
+    margin-bottom: 5px !important;
+}
+
+.product-limit-value {
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    color: #172b4d;
+}
+
+.application-form-footer {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 14px;
+    border-top: 1px solid #edf0f5;
+    padding-top: 24px;
+    margin-top: 8px;
+}
+
+.application-cancel-button,
+.application-submit-button {
+    border-radius: 8px !important;
+    padding: 10px 24px !important;
+    text-transform: none !important;
+    font-weight: 600 !important;
+}
+
+.application-submit-button {
+    background: #2563eb !important;
+    box-shadow: none !important;
+}
+
+.application-submit-button:hover {
+    background: #1d4ed8 !important;
+}
+
+@media (max-width: 768px) {
+    .application-page {
+        padding: 20px 12px;
+    }
+
+    .application-content {
+        max-width: 100%;
+    }
+
+    .application-form-card {
+        padding: 20px 15px;
+    }
+
+    .application-form-footer {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .application-form-footer button {
+        width: 100%;
+    }
+}
